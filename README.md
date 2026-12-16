@@ -45,4 +45,4 @@ Use `npm start` instead for the projects built with Create React App. Unsplash I
 
 ## Support
 
-If the content helped you, you can [buy me a coffee](https://www.buymeacoffee.com/johnsmilga) or star the repo. All my courses are at [johnsmilga.com](https://www.johnsmilga.com/).
+If the content helped you, you can [buy me a coffee](https://www.buymeacoffee.com/johnsmilga) or star the repo. All my courses are at [codingaddict.dev](https://codingaddict.dev/).
